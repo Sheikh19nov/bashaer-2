@@ -1,0 +1,26 @@
+/* Catalogue cards. The theme owns the row and scroller; this only fills the photo box. */
+
+.bsh-home-catalog .bsh-card-media img {
+	display: block;
+	width: 100%;
+	height: 100%;
+	object-fit: cover;
+}
+
+.bsh-home-catalog .bsh-card-img-alt {
+	position: absolute;
+	inset: 0;
+	opacity: 0;
+}
+
+@media (min-width: 768px) {
+	.bsh-home-catalog .bsh-card:hover .bsh-card-img-alt,
+	.bsh-home-catalog .bsh-card:focus-visible .bsh-card-img-alt {
+		opacity: 1;
+	}
+}
+
+.bsh-home-catalog .bsh-scroller-nav {
+	justify-content: flex-end;
+	margin-bottom: 0.75rem;
+}

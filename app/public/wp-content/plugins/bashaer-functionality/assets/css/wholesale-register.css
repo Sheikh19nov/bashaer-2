@@ -1,0 +1,94 @@
+.bsh-wh-form {
+	max-width: 36rem;
+	display: grid;
+	gap: 1rem;
+	box-sizing: border-box;
+}
+
+.bsh-wh-form *,
+.bsh-wh-form *::before,
+.bsh-wh-form *::after {
+	box-sizing: border-box;
+}
+
+.bsh-wh-field {
+	margin: 0;
+}
+
+.bsh-wh-field label {
+	display: block;
+	margin-bottom: 0.35rem;
+	font-size: 0.875rem;
+	font-weight: 600;
+	color: #141414;
+}
+
+.bsh-wh-req {
+	color: #b0182b;
+	margin-left: 0.15rem;
+}
+
+.bsh-wh-field .bsh-input {
+	width: 100%;
+	min-height: 44px;
+	border: 1px solid #e4e4e4;
+	padding: 0.5rem 0.75rem;
+	font-size: 1rem;
+	background: #fff;
+	color: #141414;
+	border-radius: 0;
+}
+
+.bsh-wh-field.is-invalid .bsh-input {
+	border-color: #b0182b;
+}
+
+.bsh-wh-error,
+.bsh-wh-form-error {
+	display: block;
+	margin-top: 0.35rem;
+	font-size: 0.8125rem;
+	color: #b0182b;
+}
+
+.bsh-wh-form-error {
+	margin: 0;
+}
+
+.bsh-wh-field--check label {
+	display: flex;
+	align-items: flex-start;
+	gap: 0.5rem;
+	font-weight: 400;
+}
+
+.bsh-wh-field--check input {
+	margin-top: 0.2rem;
+	width: 1.1rem;
+	height: 1.1rem;
+	flex-shrink: 0;
+}
+
+.bsh-wh-submit {
+	min-height: 44px;
+}
+
+.bsh-wh-confirm {
+	max-width: 36rem;
+	padding: 1.25rem;
+	background: #f6f5f3;
+	color: #141414;
+}
+
+.bsh-wh-confirm p {
+	margin: 0;
+}
+
+.bsh-hp {
+	position: absolute;
+	left: -10000px;
+	top: auto;
+	width: 1px;
+	height: 1px;
+	overflow: hidden;
+}

@@ -1,0 +1,20 @@
+/*
+Theme Name: Bashaer
+Theme URI: https://bashaer.pk/
+Author: Bashaer
+Author URI: https://bashaer.pk/
+Description: Mobile-first WooCommerce theme for bashaer.pk, built for Android traffic on slow connections. All styling is compiled with Tailwind CSS into assets/css/app.css; this file carries the theme header only and is never enqueued.
+Version: 1.0.0
+Requires at least: 6.4
+Tested up to: 7.1
+Requires PHP: 8.1
+WC requires at least: 8.0
+WC tested up to: 11.1.1
+License: GNU General Public License v2 or later
+License URI: https://www.gnu.org/licenses/gpl-2.0.html
+Text Domain: bashaer
+Tags: e-commerce, custom-logo, custom-menu, featured-images, translation-ready
+
+Bashaer is based on Underscores https://underscores.me/, (C) 2012-2020 Automattic, Inc.
+Underscores is distributed under the terms of the GNU GPL v2 or later.
+*/

@@ -1,0 +1,16 @@
+# Dependencies
+node_modules/
+
+# OS noise
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Local Lighthouse dumps
+reports/
+
+# The compiled Tailwind bundle is committed: the server has no Node and no
+# build step, so this file must ship in the repo. Never add it to this list.
+!assets/css/app.css

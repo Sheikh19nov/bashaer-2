@@ -1,0 +1,95 @@
+{
+  "currency": "Rs",
+  "models": [
+    {
+      "slug": "sofa-3",
+      "sofaId": "3",
+      "name": "Sofa 3",
+      "seatNote": "Fabric sofa",
+      "group": "sofas",
+      "price": 79000,
+      "categories": ["furniture", "sofas"],
+      "views": ["front"]
+    },
+    {
+      "slug": "sofa-4",
+      "sofaId": "4",
+      "name": "Sofa 4",
+      "seatNote": "Fabric sofa",
+      "group": "sofas",
+      "price": 79000,
+      "categories": ["furniture", "sofas"],
+      "views": ["front"]
+    },
+    {
+      "slug": "sofa-5",
+      "sofaId": "5",
+      "name": "Sofa 5",
+      "seatNote": "Fabric sofa",
+      "group": "sofas",
+      "price": 79000,
+      "categories": ["furniture", "sofas"],
+      "views": ["front"]
+    },
+    {
+      "slug": "sofa-6",
+      "sofaId": "6",
+      "name": "Sofa 6",
+      "seatNote": "Fabric sofa",
+      "group": "sofas",
+      "price": 79000,
+      "categories": ["furniture", "sofas"],
+      "views": ["front"]
+    },
+    {
+      "slug": "sofa-7",
+      "sofaId": "7",
+      "name": "Sofa 7",
+      "seatNote": "Fabric sofa",
+      "group": "sofas",
+      "price": 79000,
+      "categories": ["furniture", "sofas"],
+      "views": ["front"]
+    },
+    {
+      "slug": "sofa-10",
+      "sofaId": "10",
+      "name": "Sofa 10",
+      "seatNote": "Fabric sofa",
+      "group": "sofas",
+      "price": 79000,
+      "categories": ["furniture", "sofas"],
+      "views": ["front"]
+    },
+    {
+      "slug": "sofa-11",
+      "sofaId": "11",
+      "name": "Sofa 11",
+      "seatNote": "Fabric sofa",
+      "group": "sofas",
+      "price": 79000,
+      "categories": ["furniture", "sofas"],
+      "views": ["front"]
+    },
+    {
+      "slug": "sofa-27",
+      "sofaId": "27",
+      "name": "Sofa 27",
+      "seatNote": "Fabric sofa",
+      "group": "sofas",
+      "price": 79000,
+      "categories": ["furniture", "sofas"],
+      "views": ["front"]
+    },
+    {
+      "slug": "sofa-31",
+      "sofaId": "31",
+      "name": "Sofa 31",
+      "seatNote": "Fabric sofa",
+      "group": "sofas",
+      "price": 79000,
+      "categories": ["furniture", "sofas"],
+      "views": ["front"]
+    }
+  ]
+}

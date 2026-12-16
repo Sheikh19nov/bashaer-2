@@ -1,0 +1,232 @@
+/* Hallmark · critical slice of app.css (Studio): header, announce bar and hero only.
+ * Compiled at build time into template-parts/critical-css.php.
+ * Preflight is off so this stays small; app.css still ships the full reset.
+ * Every rule here must match app.css: anything set here and not there leaks.
+ */
+@import "./tokens.css";
+
+html { -webkit-text-size-adjust: 100%; overflow-x: clip; }
+body {
+  margin: 0;
+  overflow-x: clip;
+  background: var(--color-paper);
+  color: var(--color-ink);
+  font-family: var(--font-body);
+  font-synthesis: none;
+}
+[lang="ar"] {
+  font-family: var(--font-arabic);
+  letter-spacing: 0;
+}
+img, svg, video { display: block; max-width: 100%; height: auto; }
+button, input { font: inherit; }
+[hidden] { display: none !important; }
+h1 { margin: 0; font-family: var(--font-display); font-weight: 400; }
+
+/* Printed from the plugin cart-count helper, so Tailwind cannot see the class names. */
+.bsh-cart-count-wrap { display: contents; }
+.bsh-cart-count {
+  pointer-events: none;
+  position: absolute;
+  right: -0.125rem;
+  top: 0.125rem;
+  display: grid;
+  height: 18px;
+  min-width: 18px;
+  place-items: center;
+  border-radius: 9999px;
+  background: var(--color-accent);
+  padding: 0 var(--space-2xs);
+  font-size: 11px;
+  font-weight: 600;
+  line-height: 1;
+  color: var(--color-accent-ink);
+}
+
+@tailwind components;
+@tailwind utilities;
+
+@layer components {
+  .bsh-container { @apply mx-auto w-full max-w-screen-xl px-4 sm:px-6 lg:px-8; }
+
+  .bsh-btn {
+    @apply relative inline-flex min-h-[48px] items-center justify-center gap-2 rounded-pill
+           border border-solid px-6 py-3 text-[15px] font-medium leading-tight no-underline;
+    white-space: nowrap;
+    background-color: var(--color-accent);
+    color: var(--color-accent-ink);
+    border-color: var(--color-ink);
+    box-shadow: inset 0 0 0 2px var(--color-accent), inset 0 0 0 3px color-mix(in oklab, var(--color-ink) 38%, transparent);
+  }
+
+  .bsh-input {
+    @apply w-full min-h-[48px] border border-solid border-muted bg-paper-hi px-4 py-2 text-base;
+    border-radius: var(--radius-pill);
+  }
+
+  .screen-reader-text { @apply sr-only; }
+
+  .bsh-site { @apply flex min-h-screen flex-col; }
+
+  .bsh-announce { @apply relative overflow-hidden bg-ink text-paper; max-width: 100%; contain: inline-size; }
+  .bsh-announce-track { @apply mx-auto flex overflow-hidden px-4 sm:px-6 lg:px-8; scrollbar-width: none; width: max-content; max-width: none; animation: bsh-announce-marquee 36s linear infinite; }
+  .bsh-announce-list[aria-hidden="true"] { display: flex; }
+  .bsh-announce-list { @apply m-0 flex shrink-0 list-none flex-nowrap items-center gap-6 p-0; }
+  .bsh-announce-item { @apply flex h-9 shrink-0 items-center gap-6 whitespace-nowrap text-[13px] text-paper/85; }
+  @keyframes bsh-announce-marquee { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+  @media (min-width: 1280px) {
+    .bsh-announce-track { width: 100%; max-width: var(--container); animation: none; }
+    .bsh-announce-list[aria-hidden="true"] { display: none; }
+    .bsh-announce-list { width: 100%; justify-content: space-between; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .bsh-announce-track { width: 100%; max-width: 100%; animation: none; overflow-x: auto; }
+    .bsh-announce-list[aria-hidden="true"] { display: none; }
+  }
+
+  .bsh-header { @apply sticky top-0 z-30 border-b border-solid border-transparent bg-paper; }
+  .bsh-header-bar { @apply relative flex h-16 min-w-0 items-center gap-1 lg:h-[76px] lg:gap-4 xl:gap-6; }
+  .bsh-header-actions { @apply ml-auto flex shrink-0 items-center gap-0.5 lg:ml-0; }
+  .bsh-header-search {
+    @apply ml-auto hidden min-w-0 shrink lg:block;
+    flex: 1 1 9rem;
+    width: auto;
+    max-width: 18rem;
+  }
+
+  .bsh-icon-btn {
+    @apply relative inline-flex h-11 w-11 shrink-0 items-center justify-center rounded-pill text-ink;
+  }
+
+  .bsh-wordmark {
+    @apply inline-flex h-full shrink-0 items-center whitespace-nowrap font-display text-[1.375rem]
+           font-normal leading-none tracking-[0.08em] text-ink no-underline lg:text-[1.625rem];
+    background-color: transparent;
+    border: 0;
+    padding: 0;
+  }
+
+  .bsh-logo-scene {
+    display: block;
+    height: 100%;
+    background-color: transparent;
+    border: 0;
+    padding: 0;
+    perspective: 640px;
+  }
+  .bsh-logo-card {
+    position: relative;
+    display: block;
+    height: 100%;
+    background-color: transparent;
+    border: 0;
+    padding: 0;
+    transform-style: preserve-3d;
+    animation: none;
+  }
+  .bsh-logo-sizer,
+  .bsh-logo-face {
+    background-color: transparent;
+    border: 0;
+    padding: 0;
+    white-space: nowrap;
+  }
+  .bsh-logo-sizer {
+    display: flex;
+    align-items: center;
+    height: 100%;
+    visibility: hidden;
+  }
+  .bsh-logo-face {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    backface-visibility: hidden;
+  }
+  .bsh-logo-face-ar {
+    transform: rotateY(180deg);
+    font-size: 1.15em;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .bsh-logo-face-ar { display: none; }
+  }
+
+  .bsh-nav { @apply m-0 flex list-none items-center gap-1 p-0; }
+
+  .bsh-search,
+  .bsh-search-box { @apply relative; }
+  .bsh-search-icon { @apply pointer-events-none absolute left-4 top-1/2 -translate-y-1/2 text-muted; }
+  .bsh-search-box .bsh-search-input {
+    @apply min-h-[46px] rounded-pill border-line bg-wash pl-11 pr-12 text-[15px];
+  }
+  .bsh-search-submit,
+  .bsh-search-kbd { @apply hidden; }
+
+  .bsh-search-panel { @apply max-h-0 overflow-hidden opacity-0; }
+
+  .bsh-hero-wrap {
+    --hero-pad-x: 0px;
+    --hero-pad-t: 0px;
+    @apply relative mx-auto max-w-[calc(var(--container)+3rem)];
+    padding: var(--hero-pad-t) var(--hero-pad-x) 0;
+  }
+  @media (min-width: 640px) { .bsh-hero-wrap { --hero-pad-x: 1.25rem; --hero-pad-t: 1.25rem; } }
+  @media (min-width: 1024px) { .bsh-hero-wrap { --hero-pad-x: 1.5rem; --hero-pad-t: 1.5rem; } }
+  .bsh-hero {
+    @apply relative isolate aspect-[4/5] max-h-[calc(100svh-6.5rem)] min-h-[440px] w-full
+           overflow-hidden bg-ink sm:aspect-[4/3] sm:min-h-[420px] sm:rounded
+           lg:aspect-[16/7] lg:max-h-[720px];
+  }
+  .bsh-hero-layer { @apply pointer-events-none absolute inset-0 opacity-0; }
+  .bsh-hero-layer.is-active { @apply opacity-100; }
+  .bsh-hero-video { @apply block h-full w-full object-cover; }
+  .bsh-hero-poster {
+    position: absolute;
+    inset: 0;
+    z-index: 0;
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+  }
+  .bsh-hero-layer .bsh-hero-video { position: relative; z-index: 1; }
+  .bsh-hero-veil {
+    @apply absolute inset-0 z-[1];
+    background:
+      linear-gradient(to top, color-mix(in oklab, var(--color-ink) 82%, transparent) 0%, color-mix(in oklab, var(--color-ink) 35%, transparent) 45%, color-mix(in oklab, var(--color-ink) 5%, transparent) 75%),
+      linear-gradient(to right, color-mix(in oklab, var(--color-ink) 35%, transparent), transparent 60%);
+  }
+  .bsh-hero-content {
+    @apply pointer-events-none absolute inset-0 z-10 flex items-end pb-6 sm:pb-8 lg:pb-12;
+  }
+  @media (min-width: 640px) {
+    .bsh-hero-content > .bsh-container { @apply px-8 lg:px-12; }
+  }
+  .bsh-hero-subline {
+    @apply mt-4 max-w-[34ch] text-base leading-snug text-paper/85 sm:text-lg;
+    letter-spacing: 0;
+  }
+  .bsh-hero-subline--ar { @apply mt-1 text-sm text-paper/70 sm:text-base; }
+  .bsh-hero-headline {
+    @apply font-display text-[2.5rem] font-normal leading-[1.0] tracking-[-0.022em]
+           text-paper sm:text-[3.25rem] lg:text-[4.25rem] xl:text-[5rem];
+    max-width: min(14ch, 100%);
+    text-wrap: balance;
+    overflow-wrap: break-word;
+    min-width: 0;
+  }
+  .bsh-hero-actions { @apply mt-7 flex flex-wrap gap-3; }
+  .bsh-hero-controls { @apply mt-6 flex items-center gap-3 border-t border-paper/15 pt-4 sm:mt-8; }
+  .bsh-hero-tabs { @apply flex min-w-0 flex-1 gap-2 overflow-hidden sm:max-w-md; }
+  .bsh-hero-tab {
+    @apply relative flex min-h-[44px] flex-1 items-center justify-start
+           border-0 bg-transparent px-0 text-left text-sm font-medium text-paper/70;
+  }
+  .bsh-hero-tab.is-active { @apply text-paper; }
+  @media (max-width: 359px) {
+    .bsh-hero { min-height: 320px; }
+    .bsh-hero-headline { font-size: 1.75rem; }
+    .bsh-wordmark { font-size: 1.125rem; letter-spacing: 0.06em; }
+  }
+}

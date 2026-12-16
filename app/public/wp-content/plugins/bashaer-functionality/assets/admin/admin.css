@@ -1,0 +1,93 @@
+.bsh-status-pill {
+	display: inline-block;
+	padding: 0.15em 0.6em;
+	font-size: 12px;
+	font-weight: 600;
+	line-height: 1.6;
+	letter-spacing: 0.02em;
+	text-transform: uppercase;
+}
+
+.bsh-status-pill--pending {
+	background: #f5e6c8;
+	color: #7a5b12;
+}
+
+.bsh-status-pill--approved {
+	background: #d8ead3;
+	color: #1e5b2a;
+}
+
+.bsh-status-pill--rejected {
+	background: #edd6d6;
+	color: #7a1f1f;
+}
+
+.bsh-status-pill--available {
+	background: #d8ead3;
+	color: #1e5b2a;
+}
+
+.bsh-status-pill--reserved {
+	background: #f5e6c8;
+	color: #7a5b12;
+}
+
+.bsh-status-pill--sold_out {
+	background: #edd6d6;
+	color: #7a1f1f;
+}
+
+.wp-list-table .column-thumb {
+	width: 52px;
+}
+
+.wp-list-table .column-thumb img {
+	width: 48px;
+	height: 48px;
+	object-fit: cover;
+}
+
+#wpadminbar #wp-admin-bar-bashaer-wholesale-pending .awaiting-mod {
+	display: inline-block;
+	min-width: 18px;
+	height: 18px;
+	margin-left: 6px;
+	padding: 0 5px;
+	border-radius: 9px;
+	background: #d63638;
+	color: #fff;
+	font-size: 11px;
+	line-height: 18px;
+	text-align: center;
+}
+
+.bsh-glance {
+	margin: 0;
+	padding: 0;
+	list-style: none;
+}
+
+.bsh-glance li {
+	margin: 0;
+	border-bottom: 1px solid #dcdcde;
+}
+
+.bsh-glance li:last-child {
+	border-bottom: 0;
+}
+
+.bsh-glance a {
+	display: flex;
+	align-items: baseline;
+	gap: 8px;
+	padding: 10px 0;
+	text-decoration: none;
+}
+
+.bsh-glance-n {
+	font-size: 22px;
+	font-weight: 600;
+	line-height: 1.2;
+	color: #1d2327;
+}

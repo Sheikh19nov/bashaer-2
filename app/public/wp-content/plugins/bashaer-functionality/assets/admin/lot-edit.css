@@ -1,0 +1,160 @@
+@media (max-width: 782px) {
+	body.post-php.post-type-wholesale_lot #wpcontent,
+	body.post-new-php.post-type-wholesale_lot #wpcontent {
+		padding-left: 10px;
+	}
+
+	body.post-php.post-type-wholesale_lot #poststuff,
+	body.post-new-php.post-type-wholesale_lot #poststuff {
+		min-width: 0;
+		padding-top: 8px;
+	}
+
+	body.post-php.post-type-wholesale_lot #post-body.columns-2 #postbox-container-1,
+	body.post-new-php.post-type-wholesale_lot #post-body.columns-2 #postbox-container-1 {
+		width: 100%;
+		margin: 0;
+		float: none;
+	}
+
+	body.post-php.post-type-wholesale_lot #poststuff #post-body.columns-2,
+	body.post-new-php.post-type-wholesale_lot #poststuff #post-body.columns-2 {
+		margin-right: 0;
+	}
+
+	body.post-php.post-type-wholesale_lot #titlediv input[type="text"],
+	body.post-new-php.post-type-wholesale_lot #titlediv input[type="text"],
+	body.post-php.post-type-wholesale_lot .acf-input input[type="text"],
+	body.post-new-php.post-type-wholesale_lot .acf-input input[type="text"],
+	body.post-php.post-type-wholesale_lot .acf-input input[type="number"],
+	body.post-new-php.post-type-wholesale_lot .acf-input input[type="number"],
+	body.post-php.post-type-wholesale_lot .acf-input textarea,
+	body.post-new-php.post-type-wholesale_lot .acf-input textarea,
+	body.post-php.post-type-wholesale_lot .acf-input select,
+	body.post-new-php.post-type-wholesale_lot .acf-input select {
+		width: 100%;
+		max-width: 100%;
+		min-height: 44px;
+		font-size: 16px;
+		line-height: 1.4;
+		box-sizing: border-box;
+	}
+
+	body.post-php.post-type-wholesale_lot .acf-field,
+	body.post-new-php.post-type-wholesale_lot .acf-field {
+		padding: 12px 0;
+	}
+
+	body.post-php.post-type-wholesale_lot .acf-label,
+	body.post-new-php.post-type-wholesale_lot .acf-label {
+		margin-bottom: 8px;
+	}
+
+	body.post-php.post-type-wholesale_lot .acf-image-uploader,
+	body.post-new-php.post-type-wholesale_lot .acf-image-uploader,
+	body.post-php.post-type-wholesale_lot .acf-file-uploader,
+	body.post-new-php.post-type-wholesale_lot .acf-file-uploader {
+		max-width: 100%;
+	}
+
+	body.post-php.post-type-wholesale_lot .acf-image-uploader .show-if-value img,
+	body.post-new-php.post-type-wholesale_lot .acf-image-uploader .show-if-value img {
+		max-width: 100%;
+		height: auto;
+	}
+
+	body.post-php.post-type-wholesale_lot .acf-button,
+	body.post-new-php.post-type-wholesale_lot .acf-button,
+	body.post-php.post-type-wholesale_lot .acf-button-group label,
+	body.post-new-php.post-type-wholesale_lot .acf-button-group label {
+		min-height: 44px;
+		display: inline-flex;
+		align-items: center;
+		justify-content: center;
+		padding: 8px 12px;
+	}
+
+	body.post-php.post-type-wholesale_lot #submitdiv .inside,
+	body.post-new-php.post-type-wholesale_lot #submitdiv .inside {
+		padding: 12px;
+	}
+
+	body.post-php.post-type-wholesale_lot #submitdiv #major-publishing-actions,
+	body.post-new-php.post-type-wholesale_lot #submitdiv #major-publishing-actions,
+	body.post-php.post-type-wholesale_lot #submitdiv #publishing-action,
+	body.post-new-php.post-type-wholesale_lot #submitdiv #publishing-action,
+	body.post-php.post-type-wholesale_lot #submitdiv #delete-action,
+	body.post-new-php.post-type-wholesale_lot #submitdiv #delete-action {
+		float: none;
+		width: 100%;
+		text-align: left;
+		margin: 0;
+	}
+
+	body.post-php.post-type-wholesale_lot #submitdiv .button,
+	body.post-new-php.post-type-wholesale_lot #submitdiv .button,
+	body.post-php.post-type-wholesale_lot #submitdiv #publish,
+	body.post-new-php.post-type-wholesale_lot #submitdiv #publish,
+	body.post-php.post-type-wholesale_lot #submitdiv #post-preview,
+	body.post-new-php.post-type-wholesale_lot #submitdiv #post-preview,
+	body.post-php.post-type-wholesale_lot #submitdiv .preview,
+	body.post-new-php.post-type-wholesale_lot #submitdiv .preview {
+		width: 100%;
+		max-width: 100%;
+		min-height: 44px;
+		margin: 0 0 8px;
+		float: none;
+		display: block;
+		box-sizing: border-box;
+		font-size: 16px;
+		line-height: 44px;
+		padding: 0 12px;
+	}
+
+	body.post-php.post-type-wholesale_lot .misc-pub-section,
+	body.post-new-php.post-type-wholesale_lot .misc-pub-section {
+		padding: 10px 0;
+		font-size: 14px;
+	}
+
+	body.post-php.post-type-wholesale_lot .bsh-lot-notify label,
+	body.post-new-php.post-type-wholesale_lot .bsh-lot-notify label {
+		display: flex;
+		align-items: center;
+		gap: 8px;
+		min-height: 44px;
+		font-size: 16px;
+	}
+
+	body.post-php.post-type-wholesale_lot .bsh-lot-notify input,
+	body.post-new-php.post-type-wholesale_lot .bsh-lot-notify input {
+		width: 20px;
+		height: 20px;
+	}
+
+	body.post-php.post-type-wholesale_lot #postimagediv .inside,
+	body.post-new-php.post-type-wholesale_lot #postimagediv .inside {
+		padding: 12px;
+	}
+
+	body.post-php.post-type-wholesale_lot #postimagediv img,
+	body.post-new-php.post-type-wholesale_lot #postimagediv img {
+		max-width: 100%;
+		height: auto;
+	}
+
+	body.post-php.post-type-wholesale_lot #postimagediv a,
+	body.post-new-php.post-type-wholesale_lot #postimagediv a,
+	body.post-php.post-type-wholesale_lot #postimagediv .hide-if-no-js,
+	body.post-new-php.post-type-wholesale_lot #postimagediv .hide-if-no-js {
+		display: block;
+		min-height: 44px;
+		line-height: 44px;
+		font-size: 16px;
+	}
+
+	body.post-php.post-type-wholesale_lot #postdivrich,
+	body.post-new-php.post-type-wholesale_lot #postdivrich {
+		margin-bottom: 12px;
+	}
+}

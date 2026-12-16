@@ -1,0 +1,72 @@
+:root {
+  color-scheme: light;
+  --space-3xs: 2px; --space-2xs: 4px; --space-xs: 8px; --space-sm: 12px; --space-md: 16px; --space-lg: 24px; --space-xl: 40px; --space-2xl: 64px; --space-3xl: 96px; --space-4xl: 144px;
+  --text-xs: 0.8125rem; --text-sm: 0.875rem; --text-md: 1rem; --text-lg: 1.25rem; --text-xl: 1.5625rem; --text-2xl: 1.953rem; --text-3xl: 2.441rem;
+  --text-display-s: clamp(2.25rem, 4vw + 0.5rem, 3.75rem); --text-display: clamp(2.75rem, 5vw + 1rem, 5.25rem);
+  --text-section: clamp(2rem, 2.5vw + 1rem, 3.5rem); --text-title: clamp(1.25rem, 0.75vw + 0.875rem, 1.625rem); --text-lead: clamp(1.125rem, 0.35vw + 1rem, 1.375rem);
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1); --ease-in: cubic-bezier(0.7, 0, 0.84, 0); --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --dur-micro: 120ms; --dur-short: 220ms; --dur-long: 420ms;
+  --color-error: oklch(52% 0.19 27); --color-success: oklch(50% 0.12 150);
+  --container: 1440px; --gutter: 64px; --gap-columns: 32px; --section-gap-s: 120px; --section-gap: 144px; --section-gap-l: 176px;
+  --z-base: 1; --z-raised: 10; --z-dropdown: 100; --z-sticky: 200; --z-sticky-nav: 300; --z-modal: 400; --z-toast: 500; --z-tooltip: 600;
+  --color-paper: oklch(97.2% 0.006 215); --color-paper-2: oklch(94% 0.009 215); --color-paper-3: oklch(90.5% 0.011 215); --color-paper-hi: oklch(99% 0.004 215);
+  --color-ink: oklch(16% 0.032 250); --color-ink-2: oklch(34% 0.022 245); --color-muted: oklch(49% 0.018 240);
+  --color-rule: oklch(84% 0.010 225);
+  --color-accent: oklch(68% 0.172 50); --color-accent-ink: oklch(16% 0.032 250); --color-focus: oklch(52% 0.15 48);
+  --color-dot: color-mix(in oklab, var(--color-ink) 20%, transparent); --color-mark: color-mix(in oklab, var(--color-ink) 72%, transparent);
+  --font-display: "Hedvig Letters Serif", ui-serif, Georgia, serif; --font-body: "Geist", ui-sans-serif, system-ui, sans-serif;
+  --radius-card: 3px; --radius-pill: 3px; --rule-hair: 1px;
+  --shadow-card: none;
+  --shadow-sheet: 1px 2px 0 color-mix(in oklab, var(--color-ink) 7%, transparent), 10px 18px 36px -14px color-mix(in oklab, var(--color-ink) 32%, transparent);
+  --tracking-display: -0.022em; --display-weight: 400;
+}
+
+/* Store roles beyond the Studio set: a tint of the one accent, WhatsApp's own
+   green for its mark only, and the chrome shadows. */
+:root {
+  --container: 1360px;
+  --font-arabic: "Segoe UI", Tahoma, "Geeza Pro", "Noto Naskh Arabic", sans-serif;
+  --color-accent-soft: oklch(93% 0.035 55);
+  --color-scrim: color-mix(in oklab, var(--color-ink) 45%, transparent);
+  --color-veil: oklch(16% 0.032 250);
+  --color-whatsapp: oklch(76.5% 0.19 150); --color-whatsapp-ink: oklch(48% 0.12 152);
+  --shadow-hair: 0 0 0 1px color-mix(in oklab, var(--color-ink) 8%, transparent);
+  --shadow-bar: 0 -1px 0 color-mix(in oklab, var(--color-ink) 8%, transparent);
+  --shadow-float: 0 1px 2px color-mix(in oklab, var(--color-ink) 10%, transparent);
+  --header-h: 64px;
+}
+@media (min-width: 1024px) { :root { --header-h: 76px; } }
+@media (min-width: 1536px) { :root { --container: 1480px; } }
+@media (min-width: 1920px) { :root { --container: 1680px; --gutter: 80px; } }
+
+/* The swing chair customizer paints real materials and a colour picker.
+   These are data, not the page's palette. */
+:root {
+  --swing-room: oklch(78% 0.035 70);
+  --swing-wicker: oklch(73% 0.08 75); --swing-cushion: oklch(92.5% 0.035 80);
+  --swing-shadow: oklch(22% 0 0 / 0.55);
+  --swing-dim-a: oklch(24% 0.03 60 / 0.32); --swing-dim-b: oklch(36% 0.045 65 / 0.14); --swing-dim-c: oklch(95% 0.03 75 / 0);
+  --swing-glow-a: oklch(97% 0.03 80 / 0); --swing-glow-b: oklch(95% 0.045 78 / 0.10); --swing-glow-c: oklch(98% 0.025 85 / 0.16);
+  --picker-black: oklch(0% 0 0); --picker-white: oklch(100% 0 0); --picker-white-0: oklch(100% 0 0 / 0);
+  --picker-hue: oklch(40% 0.27 268); --picker-handle: oklch(98.5% 0.006 250); --picker-handle-shadow: oklch(0% 0 0 / 0.35);
+  --picker-red: oklch(62.8% 0.258 29);
+}
+
+/* Plugins that read their own colour variables: SureCookie and the
+   leftover SureForms blocks (Astra names). */
+html {
+  --surecookie-banner-primary-color: var(--color-ink) !important;
+  --surecookie-banner-primary-hover-color: var(--color-ink-2) !important;
+  --surecookie-banner-secondary-color: var(--color-paper) !important;
+  --surecookie-banner-secondary-text-color: var(--color-ink) !important;
+  --surecookie-banner-primary-text-color: var(--color-paper) !important;
+  --surecookie-banner-text-color: var(--color-ink) !important;
+  --surecookie-banner-background-color: var(--color-paper) !important;
+}
+:root {
+  --ast-global-color-0: var(--color-ink); --ast-global-color-1: var(--color-muted);
+  --ast-global-color-2: var(--color-ink); --ast-global-color-3: var(--color-rule);
+  --ast-global-color-4: var(--color-paper-2); --ast-global-color-5: var(--color-paper);
+  --ast-global-color-6: var(--color-paper-2); --ast-global-color-7: var(--color-ink-2);
+  --ast-global-color-8: var(--color-ink);
+}

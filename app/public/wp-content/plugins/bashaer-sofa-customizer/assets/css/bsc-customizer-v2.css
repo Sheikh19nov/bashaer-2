@@ -1,0 +1,187 @@
+/**
+ * Multi-zone customizer. Cream card, circular swatches, no sideways scroll at 360px.
+ */
+
+.bsc-v2,
+.bsc-v2 *,
+.bsc-v2 *::before,
+.bsc-v2 *::after,
+.bsc-model-grid,
+.bsc-model-grid *,
+.bsc-models,
+.bsc-models * {
+	box-sizing: border-box;
+}
+
+.bsc-v2 {
+	max-width: 100%;
+	min-width: 0;
+	margin: 16px 0 0;
+	overflow-x: hidden;
+}
+
+.bsc-v2-card {
+	max-width: 100%;
+	min-width: 0;
+	padding: 16px;
+	background: #faf8f5;
+	border: 1px solid rgba(30, 30, 32, 0.08);
+}
+
+.bsc-v2-zone[hidden] {
+	display: none;
+}
+
+.bsc-v2-zone {
+	min-width: 0;
+	margin: 0 0 14px;
+	padding: 0;
+	border: 0;
+}
+
+.bsc-v2-legend {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: baseline;
+	gap: 6px;
+	margin: 0 0 8px;
+	color: #1e1e20;
+	font-size: 12px;
+	font-weight: 600;
+	letter-spacing: 0.06em;
+	line-height: 1.4;
+	text-transform: uppercase;
+}
+
+.bsc-v2-legend span {
+	color: #5c5852;
+	font-weight: 500;
+	letter-spacing: 0;
+	text-transform: none;
+}
+
+.bsc-v2-row,
+.bsc-v2-presets {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	max-width: 100%;
+	min-width: 0;
+	gap: 8px;
+}
+
+.bsc-v2-picker {
+	flex: 0 0 auto;
+	width: 44px;
+	height: 44px;
+	margin: 0;
+	padding: 0;
+	border: 1px solid rgba(30, 30, 32, 0.18);
+	border-radius: 50%;
+	background: transparent;
+	cursor: pointer;
+	overflow: hidden;
+	-webkit-appearance: none;
+	appearance: none;
+}
+
+.bsc-v2-picker::-webkit-color-swatch-wrapper {
+	padding: 0;
+}
+
+.bsc-v2-picker::-webkit-color-swatch {
+	border: 0;
+	border-radius: 50%;
+}
+
+.bsc-v2-picker::-moz-color-swatch {
+	border: 0;
+	border-radius: 50%;
+}
+
+.bsc-v2-picker:focus-visible,
+.bsc-v2-preset:focus-visible,
+.bsc-v2-reset:focus-visible {
+	outline: 2px solid #1e1e20;
+	outline-offset: 2px;
+}
+
+.bsc-v2-preset {
+	flex: 0 0 auto;
+	width: 36px;
+	height: 36px;
+	padding: 0;
+	border: 1px solid rgba(30, 30, 32, 0.18);
+	border-radius: 50%;
+	cursor: pointer;
+}
+
+.bsc-v2-preset.is-current {
+	box-shadow: 0 0 0 2px #faf8f5, 0 0 0 4px #1e1e20;
+}
+
+.bsc-v2-reset {
+	min-height: 44px;
+	margin: 2px 0 0;
+	padding: 8px 16px;
+	border: 1px solid rgba(30, 30, 32, 0.2);
+	background: transparent;
+	color: #1e1e20;
+	font: inherit;
+	font-size: 13px;
+	letter-spacing: 0.04em;
+	text-transform: uppercase;
+	cursor: pointer;
+}
+
+.bsc-model-grid,
+.bsc-models {
+	display: flex;
+	flex-wrap: wrap;
+	max-width: 100%;
+	min-width: 0;
+	gap: 8px;
+	margin: 0;
+	padding: 0;
+	overflow-x: hidden;
+}
+
+.bsc-model-grid .bsc-model,
+.bsc-models .bsc-model {
+	flex: 1 1 7.5rem;
+	min-width: 0;
+	max-width: 100%;
+}
+
+.bsc-stage .bsc-v2-paint {
+	position: absolute;
+	z-index: 4;
+	display: block;
+	pointer-events: none;
+	image-rendering: auto;
+}
+
+.bsc-stage.bsc-v2-on .bsc-shadow,
+.bsc-stage.bsc-v2-on .bsc-mat,
+.bsc-stage.bsc-v2-on .bsc-dim,
+.bsc-stage.bsc-v2-on .bsc-glow {
+	display: none;
+	visibility: hidden;
+}
+
+@media (max-width: 360px) {
+	.bsc-v2-card {
+		padding: 12px;
+	}
+
+	.bsc-model-grid,
+	.bsc-models {
+		gap: 8px;
+	}
+
+	.bsc-model-grid .bsc-model,
+	.bsc-models .bsc-model {
+		flex: 1 1 calc(50% - 8px);
+		min-width: 0;
+	}
+}
